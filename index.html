@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>دليفري | طلبات الطعام</title>
+
+    <!-- ملف CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header class="top-bar">
+
+        <div class="header-container">
+
+            <!-- أزرار اليمين -->
+            <nav class="right-menu">
+
+                <a href="#home" class="nav-btn">
+                    <i class="fa-solid fa-house"></i>
+                    الرئيسية
+                </a>
+
+                <a href="#products" class="nav-btn">
+                    <i class="fa-solid fa-utensils"></i>
+                    المنتجات
+                </a>
+
+            </nav>
+            <!-- ================= سلة المشتريات ================= -->
+
+<button class="cart-button" id="cartButton">
+    <i class="fa-solid fa-cart-shopping"></i>
+
+    <span class="cart-count" id="cartCount">0</span>
+</button>
+
+
+<div class="cart-box" id="cartBox">
+
+    <div class="cart-header">
+
+        <h2>
+            <i class="fa-solid fa-cart-shopping"></i>
+            سلة المشتريات
+        </h2>
+
+        <button class="close-cart" id="closeCart">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+    </div>
+
+
+    <div class="cart-items" id="cartItems">
+
+        <p class="empty-cart">
+            السلة فارغة 🛒
+        </p>
+
+    </div>
+
+
+    <div class="cart-footer">
+
+        <div class="total">
+
+            <span>الإجمالي:</span>
+
+            <strong id="cartTotal">
+                0 ل.س
+            </strong>
+
+        </div>
+
+
+        <button class="order-button" id="orderButton">
+
+            <i class="fa-solid fa-check"></i>
+
+            تأكيد الطلب
+
+        </button>
+
+
+        <button class="clear-cart" id="clearCart">
+
+            <i class="fa-solid fa-trash"></i>
+
+            حذف جميع الطلبات
+
+        </button>
+
+    </div>
+
+</div>
+
+
+            <!-- ================= LOGO ================= -->
+            <div class="logo-container">
+
+                <div class="logo">
+                    <i class="fa-solid fa-motorcycle"></i>
+                </div>
+
+                <h1>hindick</h1>
+
+                <span>طلباتك توصلك لباب بيتك</span>
+
+            </div>
+
+
+            <!-- أزرار اليسار -->
+            <nav class="left-menu">
+
+                <!-- القائمة المنسدلة -->
+                <div class="dropdown">
+
+                    <button class="nav-btn dropdown-btn">
+                        <i class="fa-solid fa-list"></i>
+                        الأقسام
+                        <i class="fa-solid fa-chevron-down arrow"></i>
+                    </button>
+
+                    <div class="dropdown-menu">
+
+                        <a href="#western">
+                            <i class="fa-solid fa-burger"></i>
+                            أكل غربي
+                        </a>
+
+                        <a href="#eastern">
+                            <i class="fa-solid fa-bowl-food"></i>
+                            أكل شرقي
+                        </a>
+
+                        <a href="#arabic">
+                            <i class="fa-solid fa-utensils"></i>
+                            أكل عربي
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <a href="#contact" class="nav-btn">
+                    <i class="fa-solid fa-phone"></i>
+                    تواصل معنا
+                </a>
+
+            </nav>
+
+        </div>
+
+
+        <!-- ================= SOCIAL MEDIA ================= -->
+        <div class="social-icons">
+
+            <a href="#" class="whatsapp" title="واتساب">
+                <i class="fa-brands fa-whatsapp"></i>
+            </a>
+
+            <a href="#" class="facebook" title="فيسبوك">
+                <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <a href="#" class="instagram" title="إنستغرام">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h2>
+                أشهى الأكلات
+                <span>بين يديك</span>
+            </h2>
+
+            <p>
+                اطلب وجبتك المفضلة واستمتع بتوصيل سريع
+                حتى باب منزلك
+            </p>
+
+            <a href="#products" class="main-btn">
+                <i class="fa-solid fa-cart-shopping"></i>
+                اطلب الآن
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= CATEGORIES ================= -->
+    <section class="categories">
+
+        <h2>أقسام الطعام</h2>
+
+        <p class="section-description">
+            اختر القسم الذي تريده واستكشف أشهى الوجبات
+        </p>
+
+        <div class="category-container">
+
+            <div class="category-card" id="western">
+
+                <div class="category-icon">
+                    <i class="fa-solid fa-burger"></i>
+                </div>
+
+                <h3>أكل غربي</h3>
+
+                <p>
+                    برغر، بيتزا، بطاطا
+                    وأشهى الوجبات الغربية
+                </p>
+
+                <button>
+                    تصفح الأكل
+                </button>
+
+            </div>
+
+
+            <div class="category-card" id="eastern">
+
+                <div class="category-icon">
+                    <i class="fa-solid fa-bowl-food"></i>
+                </div>
+
+                <h3>أكل شرقي</h3>
+
+                <p>
+                    مشاوي، شاورما،
+                    وأطباق شرقية مميزة
+                </p>
+
+                <button>
+                    تصفح الأكل
+                </button>
+
+            </div>
+
+
+            <div class="category-card" id="arabic">
+
+                <div class="category-icon">
+                    <i class="fa-solid fa-utensils"></i>
+                </div>
+
+                <h3>أكل عربي</h3>
+
+                <p>
+                    أطباق عربية أصيلة
+                    بطعم منزلي مميز
+                </p>
+
+                <button>
+                    تصفح الأكل
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= PRODUCTS ================= -->
+    <section class="products" id="products">
+
+        <h2>المنتجات المميزة</h2>
+
+        <p class="section-description">
+            اختر وجبتك المفضلة
+        </p>
+
+        <div class="product-container">
+
+            <div class="product-card">
+
+                <div class="product-image">
+                    🍔
+                </div>
+
+                <h3>برغر دبل</h3>
+
+                <p>
+                    برغر لذيذ مع الجبنة والخضار
+                </p>
+
+                <strong>50,000 ل.س</strong>
+
+                <button>
+                    أضف للسلة
+                </button>
+
+            </div>
+
+
+            <div class="product-card">
+
+                <div class="product-image">
+                    🍕
+                </div>
+
+                <h3>بيتزا</h3>
+
+                <p>
+                    بيتزا بالجبنة والخضار
+                </p>
+
+                <strong>60,000 ل.س</strong>
+
+                <button>
+                    أضف للسلة
+                </button>
+
+            </div>
+
+
+            <div class="product-card">
+
+                <div class="product-image">
+                    🥙
+                </div>
+
+                <h3>شاورما</h3>
+
+                <p>
+                    شاورما دجاج مع البطاطا
+                </p>
+
+                <strong>35,000 ل.س</strong>
+
+                <button>
+                    أضف للسلة
+                </button>
+
+            </div>
+
+
+            <div class="product-card">
+
+                <div class="product-image">
+                    🍗
+                </div>
+
+                <h3>وجبة مشاوي</h3>
+
+                <p>
+                    تشكيلة مشاوي طازجة
+                </p>
+
+                <strong>75,000 ل.س</strong>
+
+                <button>
+                    أضف للسلة
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact" id="contact">
+
+        <h2>تواصل معنا</h2>
+
+        <p>
+            نحن جاهزون لاستقبال طلباتكم واستفساراتكم
+        </p>
+
+        <div class="contact-info">
+
+            <a href="#">
+                <i class="fa-brands fa-whatsapp"></i>
+                واتساب
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-facebook"></i>
+                فيسبوك
+            </a>
+
+            <a href="#">
+                <i class="fa-brands fa-instagram"></i>
+                إنستغرام
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+
+        <div class="footer-logo">
+            <i class="fa-solid fa-motorcycle"></i>
+            دليفري
+        </div>
+
+        <p>
+            جميع الحقوق محفوظة © 2026 دليفري
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
